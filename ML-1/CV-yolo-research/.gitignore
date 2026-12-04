@@ -1,0 +1,7 @@
+.idea/
+data/datasets/
+runs/
+*.pt
+__pycache__/
+.ipynb_checkpoints/
+.venv/

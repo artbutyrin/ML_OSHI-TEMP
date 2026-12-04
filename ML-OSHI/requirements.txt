@@ -1,0 +1,12 @@
+ultralytics>=8.3.0
+# Install CUDA torch separately, e.g.:
+# python -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu124
+opencv-python
+pillow
+matplotlib
+pandas
+seaborn
+pyyaml
+jupyter
+gdown
+sahi

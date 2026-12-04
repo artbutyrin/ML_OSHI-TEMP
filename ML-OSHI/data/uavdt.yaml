@@ -1,0 +1,9 @@
+path: C:/Users/Artem/Documents/KMA/OSHI/pract/ML-2/ML-OSHI/data/datasets/UAVDT_yolo
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: car
+  1: truck
+  2: bus
